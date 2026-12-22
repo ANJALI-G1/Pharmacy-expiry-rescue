@@ -11,6 +11,14 @@
 - 🧹 Invalid rows are skipped and logged
 - 📊 See at-risk batches and the units likely to be left over
 - 📧 Send an email alert with one click
+
+  
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/8f61fc6d-f6e6-41f2-bde3-67d08f2b0ecb" width="32%" />
+  <img src="https://github.com/user-attachments/assets/014f3e02-efdf-43dc-9edf-d888845c2ae8" width="32%" />
+  <img src="https://github.com/user-attachments/assets/000e79e8-a09e-4fd0-a603-b165a8bdad49" width="32%" />
+</p>
+
  
 ## 🗺️ Architecture
  
