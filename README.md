@@ -74,5 +74,4 @@ Each batch is calculated separately, so sales are counted again for each batch o
 4. 🪣 Trigger the importer on `.csv` uploads, and set S3 CORS for the portal URL.
 5. ✏️ Change the bucket name and Region in `portal/lambda_function.py`.
  
-| Environment variable | Used by |
  
